@@ -1,0 +1,11 @@
+Variable,Descripción
+Diabetes_binary,"Diagnóstico de diabetes (0 = no, 1 = sí)"
+HighBP,Hipertensión arterial
+HighChol,Colesterol alto
+BMI,Índice de masa corporal
+Smoker,Fumador
+Stroke,Antecedentes de ictus
+PhysActivity,Actividad física
+Age,Grupo de edad
+Education,Nivel educativo
+Income,Nivel de ingresos

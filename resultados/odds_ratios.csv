@@ -1,0 +1,11 @@
+﻿Ranking;Variable;Descripción;Odds Ratio
+1;GenHlth;Estado general de salud;1.704
+2;BMI;Índice de masa corporal;1.487
+3;Age;Grupo de edad;1.452
+4;HighBP;Hipertensión arterial;1.443
+5;HighChol;Colesterol elevado;1.322
+6;CholCheck;Control de colesterol;1.286
+7;Sex;Sexo;1.139
+8;HeartDiseaseorAttack;Cardiopatía o infarto;1.068
+9;DiffWalk;Dificultad para caminar;1.052
+10;Stroke;Antecedente de ictus;1.027

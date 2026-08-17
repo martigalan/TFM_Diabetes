@@ -1,0 +1,11 @@
+﻿Modelo;Métrica;Valor
+Estándar;Accuracy;0.8505283799978212
+Estándar;Precision;0.5397698849424712
+Estándar;Recall;0.15372560193759796
+Estándar;F1-score;0.2392991794189399
+Estándar;AUC-ROC;0.8101892136847084
+Balanceado;Accuracy;0.7143043904564768
+Balanceado;Precision;0.3182604545725705
+Balanceado;Recall;0.7600797834449352
+Balanceado;F1-score;0.4486586493987049
+Balanceado;AUC-ROC;0.8105827554685582
